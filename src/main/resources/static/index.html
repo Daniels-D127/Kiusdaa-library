@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17325C">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/app.css">
+<title>KIUSDAA Library</title>
+</head>
+<body data-page="home">
+<main id="main" class="kl-main">
+  <section class="kl-hero" aria-labelledby="verse-heading">
+    <p class="kl-tagline">Faith. Knowledge. Fellowship.</p>
+    <h1 id="verse-heading" class="visually-hidden">Welcome to KIUSDAA Library. Today's verse</h1>
+    <p class="kl-verse" id="verse-text"></p>
+    <p class="kl-verse-ref" id="verse-ref"></p>
+    <button type="button" class="btn btn-outline-light mt-2" id="verse-copy">Copy verse</button>
+  </section>
+
+  <section class="kl-section" aria-label="Search">
+    <form id="search-form" role="search" class="kl-search">
+      <label for="search" class="visually-hidden">Search the library</label><span id="search-icon"></span>
+      <input id="search" type="search" class="form-control" placeholder="Search the library" autocomplete="off">
+    </form>
+    <p class="kl-empty mt-2"><small>For now, search finds library sections. Searching inside hymns, Bible text and lessons arrives with each of those sections.</small></p>
+  </section>
+
+  <section class="kl-section" aria-labelledby="modules-heading">
+    <h2 id="modules-heading">Explore</h2>
+    <ul class="kl-modules" id="modules"></ul>
+    <p class="kl-empty" id="search-empty" hidden><strong>No section matches "<span id="search-term"></span>"</strong>Try a shorter word, such as hymn or Bible.</p>
+  </section>
+
+  <section class="kl-section" aria-labelledby="continue-heading">
+    <h2 id="continue-heading">Continue reading</h2>
+    <div class="kl-card" id="continue-body"><p class="kl-empty"><strong>Nothing started yet</strong>Your last reading position will appear here once you open a hymn, chapter or lesson.</p></div>
+  </section>
+
+  <div class="kl-section kl-grid-2">
+    <section aria-labelledby="ann-heading">
+      <h2 id="ann-heading">Announcements</h2>
+      <div class="kl-card"><p class="kl-empty"><strong>No announcements</strong>Official KIUSDAA announcements will be listed here once publishing is set up.</p></div>
+    </section>
+    <section aria-labelledby="ev-heading">
+      <h2 id="ev-heading">Upcoming events</h2>
+      <div class="kl-card"><p class="kl-empty"><strong>No upcoming events</strong>Event dates and venues will appear here once events are published.</p></div>
+    </section>
+    <section aria-labelledby="hymn-heading">
+      <h2 id="hymn-heading">Hymn of the week</h2>
+      <div class="kl-card"><p class="kl-empty"><strong>Not chosen yet</strong>An administrator will choose a hymn each week after the hymnals are added.</p></div>
+    </section>
+    <section aria-labelledby="dev-heading">
+      <h2 id="dev-heading">Daily devotional</h2>
+      <div class="kl-card"><p class="kl-empty"><strong>No devotional today</strong>Devotional readings will appear here once content has been approved for use.</p></div>
+    </section>
+  </div>
+</main>
+<script src="js/shell.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
